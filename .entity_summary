@@ -1,0 +1,1 @@
+- Minion Registrierung (minion_registrierung): vorname[string/text], nachname[string/text], email[string/email], lieblingsminion[lookup/radio], minion_augen[lookup/radio], minion_eigenschaften[multiplelookup/checkbox], lieblingsessen[lookup/select], nachricht[string/textarea], zustimmung[bool]
